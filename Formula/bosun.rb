@@ -1,18 +1,18 @@
 class Bosun < Formula
   desc "Bosun machine daemon and CLI"
   homepage "https://github.com/bosun-hq/bosun"
-  version "0.1.11"
+  version "0.1.13"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/bosun-hq/bosun/releases/download/v0.1.11/bosun-0.1.11-darwin-arm64.tar.gz"
-    sha256 "31ab004c861121f58579c1e1d803f74b5fc29b4eeb0d682154e430772235bb4c"
+    url "https://github.com/bosun-hq/bosun/releases/download/v0.1.13/bosun-0.1.13-darwin-arm64.tar.gz"
+    sha256 "faf65f603fc4335243d94ec50775a53cd630fb4a48ee0681537e4e51c5ea4911"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/bosun-hq/bosun/releases/download/v0.1.11/bosun-0.1.11-linux-x64.tar.gz"
-    sha256 "5d0f2957e8006147380fd0c5c649168574d5134103ae03af3080cb0fa2048cf0"
+    url "https://github.com/bosun-hq/bosun/releases/download/v0.1.13/bosun-0.1.13-linux-x64.tar.gz"
+    sha256 "a7471570a56ddd1667481fcb9c763d92df78202341c070e0f5bd0b2ca9d5d3ad"
   end
 
   def install

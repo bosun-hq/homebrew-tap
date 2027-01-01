@@ -1,8 +1,8 @@
 cask "bosun-desktop" do
-  version "0.1.19"
-  sha256 "d2e14bad75938938672ac28909ed365b7723ffafe634be3e46c9ec0d0a53837f"
+  version "0.1.20"
+  sha256 "bcafa4db40b312853b941b47f7ca0c86fa7e61a8b92c32414de4d0a63d06deb2"
 
-  url "https://github.com/bosun-hq/bosun/releases/download/v0.1.19/bosun-client-0.1.19-macos-arm64.zip"
+  url "https://github.com/bosun-hq/bosun/releases/download/v0.1.20/bosun-client-0.1.20-macos-arm64.zip"
   name "Bosun"
   desc "End-to-end encrypted native agent chat"
   homepage "https://github.com/bosun-hq/bosun"
